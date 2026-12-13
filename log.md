@@ -3026,3 +3026,24 @@ Før pause kom er kun fig291_06 til08 klargjort videre. Originaler og Sam-/Max-m
 Ny filbasert telling:1015 av2264 bestilte jobber har resultat.png,1249 mangler,55,17 prosent. Dette er antall førsteleveranser, ikke arbeidstid eller godkjent sluttstatus. Figurark513/1758,1245 uten resultat,70,82 prosent; rom115/115, objekter86/86, ikonark9/9 og lag292/296. Returer, ugyldige kildejobber og samlet visuell/motorisk sluttkontroll står i tillegg. GRAFIKKLISTE.md har historiske ufullstendige avkrysninger; tellingen er gjort fra alle jobb.json/resultat.png og full mapping er bevart i jobbtelling.json.
 
 Alle22006 aktive modfiler er kontrollert mot publisert Git-tre. Alle9174 beskyttede input og de tre opprinnelige stashene er uendret. Nye baselinebilder som er byteidentiske med forrige faktiske kandidatkjøring er hardlenket etter hashkontroll, med alle stier bevart. Ingen motor-/pipelinekodeendring eller gammel nattprosess. Bibliotekskilden figurark-fast-storrelse og remake-/WebP-/plassreglene er brukt.
+
+## 2026-10-29 15:34 (Codex)
+
+- Tom ba om å slette det som var ufarlig å slette. Utførte den kontrollerte listen RYDDING-SAMMAX-DIG-2026-10-29.
+- Slettet seks gamle AppImage-filer og én redundant SQ1-intro-ZIP. Gjeldende Sam & Max-pakker, The Dig r22 og r21 er bevart og SHA-256-kontrollert. Introens 3772 bilder er identiske med beholdte PNG-er; mod.json og full kildekobling er sikret i prosjektets arkivmetadata-SQ1.
+- Btrfs FIDEDUPERANGE delte identiske datablokker for 168037 inoder. Ingen bildefilstier fjernet, ingen hardlenking. Kjernen sammenlignet innholdet før deling; SHA-256, størrelse og mtime ble bekreftet etter hver vellykket behandling.
+- Kontrollerte 625643 filstier uten avvik. Aktive runtimefiler, publiserte modder, beskyttede kilder, Git-HEAD, stasher og arbeidskopier er bevart. Sam & Max-produksjonen er fortsatt pauset.
+- Målt samlet økning i tilgjengelig diskplass: 26.54 GiB. Spillfunksjon er ikke testet på nytt; ingen motor- eller pipelinekode endret.
+- Journal og fullstendige SHA-kontroller: /home/tom/scratch-bm/RYDDING-SAMMAX-DIG-2026-10-29/RYDDING-UTFORT.txt. Ingen commit, push eller generell Git-pruning.
+
+## 2026-11-01 14:33 (Codex)
+
+- Diskopprydding etter Toms bestilling: 29 941 identiske filkopier deler nå Btrfs-lagring, og 515 gamle logger er tapsfritt behandlet. Kilder, modeller, bilder, Git-historikk, aktive arbeidskopier og lagringer er bevart. Én redundant Windows-ZIP er fjernet etter kontroll av alle 12 564 beholdte medlemsfiler; sju gamle BlackMap-mapper med genererte byggdata er ryddet.
+- Målt samlet plassgevinst på disken: omtrent 134 GB, fra 24 til 158 GB ledig (98 til 84 prosent brukt). 8761 installerte filstier og 408 lagrings-/innstillingshasher er kontrollert uten avvik. Ingen spillkode endret eller spilltest kjørt i oppryddingen. Nye arbeidslogger arver tapsfri komprimering. Full journal: /home/tom/scratch-bm/cleanup-20261101/RYDDING-UTFORT.txt.
+
+## 2026-12-13 (Claude)
+
+- Tom ba om å få ferdig HD-remaken og valgte en ferdig 1.0-utgave med dagens grafikk (ikke ny figurmaling nå).
+- Publisert releasen sam-max-hd-1.0 (siste utgave) med Linux-AppImage og Windows-ZIP. Det er de samme filene som i utgaven 24. oktober, kontrollert med SHA-256 før og etter opplasting (strømmet tilbake). hd-mod er uendret, a4b2c9965.
+- Test: Linux-pakken pakket ut og kjørt uten skjerm med DIGHD_VERIFY, fra start (1500 bilder) og med testhopp til rom 7, 35 og 56 (600 bilder). Avslutningskode 0, ingen feil i loggen, 0 skjermpiksler som avviker fra en fullstendig gjenoppbygd skjerm i alle kontroller. Rom 7 og 56 sett som bilde. Lagring og lasting, Windows og nettsiden ikke testet på nytt.
+- De nedlastede kopiene er slettet etter kontrollen. Bare releasenotatet og loggene ligger igjen i ~/scratch-bm/sammax-1.0.

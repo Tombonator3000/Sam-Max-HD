@@ -1,5 +1,18 @@
 # todo.md
 
+<!-- versjon-1.0-20261213:start -->
+## Sam & Max HD 1.0 utgitt 2026-12-13
+
+Tom ba 13. desember om en ferdig 1.0-utgave med dagens grafikk. [Sam & Max HD 1.0](https://github.com/Tombonator3000/Sam-Max-HD/releases/tag/sam-max-hd-1.0) er publisert som siste utgave for Linux og Windows. Pakkene er de samme filene som i utgaven 24. oktober (hd-mod a4b2c9965deae32047d805b955ad204df7312a88). Sjekksummene er kontrollert etter opplasting. Siden da er bare dokumentasjonen endret.
+
+Innhold: alle rom, objekter og ikoner malt, 292 av 296 lag, 513 av 1758 figurark (3761 ruter). Figurer som ikke er malt, glattes av motoren. Spillet kan spilles hele veien.
+
+Testet av Claude: Linux-pakkens egen motor uten skjerm fra start og i rom 7, 35 og 56. Ingen feil, og 0 avvik mot fullstendig gjenoppbygd skjerm i alle kontroller. Ikke testet: full gjennomspilling på ekte skjerm og Windows på Toms jobb-PC.
+
+Figurproduksjonen (Codex-automasjonen) er fortsatt pauset. De resterende 1245 figurarkene kan komme i senere versjoner hvis Tom starter den igjen.
+<!-- versjon-1.0-20261213:slutt -->
+
+
 <!-- Tom-pause-20261024:start -->
 ## Pauset etter Toms beskjed 2026-10-24 14:17
 
@@ -1737,3 +1750,9 @@ Det som gjenstår, viktigst først. Kryss av når noe er gjort, og logg det i `l
 
 - [ ] Vurder én felles kode-repo for alle LucasArts-HD-spillene (tanken fra 9. oktober), når Sam & Max og Zak trenger samme motor
 - [ ] Slå på push-utløseren i `.github/workflows/linux.yml` når HD virker
+
+## Diskrydding 2026-10-29
+
+- [x] RYDDING-SAMMAX-DIG-2026-10-29: verifiserte gamle arkiver fjernet og identiske bildeblokker delt; råkilder, aktivt spill og Git-arbeid bevart. Se log.md og lokal ryddejournal.
+
+- [x] Diskopprydding 2026-11-01 fullført; kilder, lagringer og aktive arbeidskopier bevart. Se /home/tom/scratch-bm/cleanup-20261101/RYDDING-UTFORT.txt.
